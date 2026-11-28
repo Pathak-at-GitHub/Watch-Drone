@@ -4,11 +4,11 @@
 <table>
   <tr>
     <td align="center">
-      <img width="495" height="416" alt="image" src="https://github.com/user-attachments/assets/aebcb82d-c8e1-4bb1-a625-c5e06a88fbed" />
+      <img  width="400" height="300" style="object-fit: contain;" src="https://github.com/user-attachments/assets/aebcb82d-c8e1-4bb1-a625-c5e06a88fbed" />
       <b> SDF File </b>
     </td>
     <td align="center">
-     <img width="1280" height="1280" alt="Image" src="https://github.com/user-attachments/assets/21216921-d88b-4d28-947e-6e4882a1ab1b" />
+     <img  width="400" height="300" style="object-fit: contain;" alt="Image" src="https://github.com/user-attachments/assets/21216921-d88b-4d28-947e-6e4882a1ab1b"  />
       <b> 3D Print </b>
     </td>
   </tr>
