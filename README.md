@@ -3,7 +3,7 @@
 
 # Demo video
 
-[![Watch Drone Simulation](https://img.shields.io/badge/▶-Watch%20Simulation-blue?style=for-the-badge)](./drone_simulation.mp4)
+[![Watch Drone Simulation](https://img.shields.io/badge/▶-Watch%20Simulation-blue?style=for-the-badge)](./Demo Video.mp4)
 
 
 
