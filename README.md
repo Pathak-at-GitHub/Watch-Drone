@@ -3,4 +3,4 @@
 
 # Demo video
 
-[▶ Watch Drone Simulation](./Demo%20Video.mp4)
+[▶ Watch Drone ](./Demo%20Video.mp4)
